@@ -1,0 +1,5 @@
+{
+  "name": "Linear Regression Lab",
+  "description": "An interactive simulation to explore linear regression. Manipulate data points to see how the line of best fit changes, learn the math behind the least squares method, and test your intuition in the 'Draw the Line' game.",
+  "requestFramePermissions": []
+}
